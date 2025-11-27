@@ -2945,13 +2945,13 @@ def create_app():
                             
                     with gr.Row(visible=False) as row_vip_settings_aquarell:
                         vip_cv2_aquarell_pinsel = gr.Slider(1, 200, value=170, step=1, label="Pinsel", info=f"Stärke")
-                        vip_cv2_aquarell_radius = gr.Slider(0.00, 1, value=0.62, step=0.01, label="Radius")
+                        vip_cv2_aquarell_radius = gr.Slider(0.01, 1, value=0.62, step=0.01, label="Radius")
                                                     
                     with gr.Row(visible=False) as row_vip_settings_bleistift:
                         vip_cv2_bleistift_buntstift=gr.Radio(["Bleistift", "Buntstift"], value="Bleistift", label="Farbe")
                         vip_cv2_bleistift_pinsel = gr.Slider(1, 50, value=20, step=1, label="Pinsel", info=f"Stärke")
                         vip_cv2_bleistift_radius = gr.Slider(0.01, 1, value=0.18, step=0.01, label="Radius")
-                        vip_cv2_bleistift_schatten = gr.Slider(0.00, 1, value=0.05, step=0.01, label="Schatten", visible=True)
+                        vip_cv2_bleistift_schatten = gr.Slider(0.01, 1, value=0.05, step=0.01, label="Schatten", visible=True)
                                                     
                     with gr.Row(visible=False) as row_vip_settings_point:
                         vip_cv2_point_color = gr.Slider(1, 200, value=20, step=5, label="Radius")
