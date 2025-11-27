@@ -2930,12 +2930,12 @@ def create_app():
 
                 
                 with gr.Row(visible=True) as row_vip_input:
-                    vip_image_input = gr.Image(value=None, label="Image", show_label=False, type="filepath")
+                    vip_image_input = gr.Image(label="Upload", height=300, type="filepath")
         
                     vip_image_input_path = gr.Textbox(visible=False)
 
                 with gr.Row(visible=False) as row_vip_out:
-                    vip_output = gr.Image(value=None, label="Image", show_label=False)
+                    vip_output = gr.Image(value=f'{DEFAULT_IMAGE}', label="Image", show_label=False)
                     vip_output_text = gr.Textbox(value="",visible=False)
 
                 with gr.Row(visible=False) as row_vip_settings:
