@@ -2581,6 +2581,9 @@ custom_html = """
         .svelte-1ipelgc { 
             display: none !important; 
         }
+        .toast-wrap { 
+            display: none !important; 
+        }
     </style>
 
     <script>
