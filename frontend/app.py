@@ -2578,6 +2578,9 @@ custom_html = """
             margin: 0 !important;
             border: none !important;
         }
+        .svelte-1ipelgc { 
+            display: none !important; 
+        }
     </style>
 
     <script>
